@@ -1,0 +1,15 @@
+name = "exam-tracker"
+main = "src/index.js"
+compatibility_date = "2025-11-08"
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+[[kv_namespaces]]
+binding = "EXAM_DATA"
+id = "8172d8958d7442e18423ac86bf1ccf3e"
+
+[vars]
+ADMIN_PASSWORD = "changeme123"
